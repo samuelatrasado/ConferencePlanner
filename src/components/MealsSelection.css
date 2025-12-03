@@ -1,0 +1,98 @@
+
+.meals-page {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #7aad40;
+  min-height: 100vh;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #6520e6;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.details-btn {
+  background-color: #00a8ff;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+.section-title {
+  text-align: center;
+  margin: 40px 0 20px 0;
+  color: white;
+  font-size: 1.8rem;
+  background-color: #2f3640;
+  padding: 15px;
+  border-radius: 10px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.meals-container {
+  width: 80%;
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.people-input {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.people-input input {
+  width: 100px;
+  padding: 5px;
+}
+
+.meals-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.meal-card {
+  background: #f1f2f6;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.total {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}

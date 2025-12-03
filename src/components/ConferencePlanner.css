@@ -1,0 +1,80 @@
+
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%;
+  background-color: #f5f6fa;
+}
+
+
+.landing-page {
+  position: relative;
+  height: 100vh;
+  background: url("../image/background.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: left;
+}
+
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 60px;
+}
+
+
+.content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 60px;
+  z-index: 2;
+  max-width: 1200px;
+}
+
+
+.left {
+  flex: 1;
+}
+
+.left h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #f5b041;
+  color: #003366;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffd480;
+}
+
+
+.right {
+  flex: 1.2;
+  color: #ffffff;
+  line-height: 1.6;
+}
